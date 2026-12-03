@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Zoya Assistant</string>
+    <string name="accessibility_service_description">Allows Zoya to automatically click buttons like the Send message button in WhatsApp for you.</string>
+    <string name="wake_word_card_title">Hey Mona Wake Word</string>
+    <string name="wake_word_card_subtitle">Low-power local standby</string>
+    <string name="wake_word_start_standby">Start \'Hey Mona\' Standby</string>
+    <string name="wake_word_start_direct">Initialize Z.O.Y.A.</string>
+    <string name="wake_word_wake_now">Wake Now</string>
+    <string name="wake_word_sleep">Sleep to Standby</string>
+    <string name="wake_word_train_button">Train Voiceprint</string>
+    <string name="wake_word_disconnect">Disconnect</string>
+    <string name="wake_word_setup_key">Setup API Key</string>
+</resources>
